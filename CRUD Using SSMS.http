@@ -1,0 +1,6 @@
+@CRUD_Using_SSMS_HostAddress = http://localhost:5241
+
+GET {{CRUD_Using_SSMS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

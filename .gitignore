@@ -1,0 +1,17 @@
+# Visual Studio temporary files
+.vs/
+bin/
+obj/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider, VS Code, etc.
+.idea/
+.vscode/
+
+# Entity Framework migrations (optional)
+Migrations/
